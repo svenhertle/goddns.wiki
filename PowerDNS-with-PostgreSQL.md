@@ -11,6 +11,7 @@ This tutorial explains how to install PowerDNS with PostgreSQL on Debian.
 We need the following DNS settings:
 
 | Name         | Type    | Destination          |
+|--------------|---------|----------------------|
 | dyn          | NS      | ns.dyn.example.org   |
 | ns.dyn       | A       | 1.2.3.4              |
 
