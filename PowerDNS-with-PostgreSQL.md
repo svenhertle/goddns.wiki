@@ -1,0 +1,1 @@
+This tutorial explains how to install PowerDNS with PostgreSQL on Debian and uses the domain `dyn.example.org`.
