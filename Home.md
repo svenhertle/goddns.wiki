@@ -1,6 +1,6 @@
 # DNS backends
 
-* PowerDNS with PostgreSQL
+* [PowerDNS with PostgreSQL](https://github.com/svenhertle/goddns/wiki/PowerDNS-with-PostgreSQL)
 
 # Clients
 
