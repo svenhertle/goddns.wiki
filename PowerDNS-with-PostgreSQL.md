@@ -2,9 +2,9 @@ This tutorial explains how to install PowerDNS with PostgreSQL on Debian.
 
 # Assumptions
 
-* The example domain is `dyn.example.org`.
+* The example domain is `dyn.example.org`
 * The server IP is `1.2.3.4` here
-* We use `ns.dyn.example.org` for the DNS server of the `dyn.example.org` zone here.
+* We use `ns.dyn.example.org` for the DNS server of the `dyn.example.org` zone here
 
 # DNS settings
 
