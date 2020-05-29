@@ -62,3 +62,10 @@ And load it:
 
 # Test
 
+This should return the IP address of the server:
+
+    dig dyn.example.org
+
+And this should return the complete SOA:
+
+    dig SOA dyn.example.org
