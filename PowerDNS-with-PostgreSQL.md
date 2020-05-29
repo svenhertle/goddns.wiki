@@ -54,3 +54,7 @@ Then configure the DNS zone. Put this SQL commands in a file (it assumes that th
 
     -- A for dyn.example.org
     INSERT INTO records (domain_id, name, content, type, ttl, prio) VALUES (1, 'dyn.example.org', '1,2,3,4', 'A', 86400, NULL);
+
+And load it: 
+
+    sudo -u postgres psql -d powerdns -a -f /tmp/zone.sql
