@@ -4,5 +4,5 @@
 
 # Clients
 
-* curl
+* [curl](https://github.com/svenhertle/goddns/wiki/curl)
 * pfSense
