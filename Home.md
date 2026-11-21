@@ -5,4 +5,5 @@
 # Clients
 
 * [curl](https://github.com/svenhertle/goddns/wiki/curl)
+* [OPNsense](https://github.com/svenhertle/goddns/wiki/OPNsense)
 * [pfSense](https://github.com/svenhertle/goddns/wiki/pfSense)
